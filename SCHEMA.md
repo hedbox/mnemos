@@ -2,7 +2,7 @@
 type: reference
 tags: [vault, schema, infinite-brain, mnemos]
 summary: "Schema Mnemos — 16 types de notes, 10 types de liens, conventions de nommage"
-created: 2026-06-04
+created: 2026-06-04T00:00
 ---
 # Mnemos — Schema du vault
 
@@ -56,7 +56,7 @@ status: a-faire         # (tasks uniquement) a-faire | fait | bug
 related:                # liens types (optionnel)
   - depends-on: kokoro-tts-setup
   - supports: hermes-100-pourcent-local
-created: 2026-05-13     # date de creation
+created: 2026-05-13T00:00  # date ISO avec heure
 ---
 ```
 

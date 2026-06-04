@@ -24,7 +24,7 @@ Quand tu apprends quelque chose de nouveau sur le projet, cree une note :
 
 1. Choisis le type adapte (fact, decision, event, etc.)
 2. Cree le fichier dans le bon dossier avec le bon nommage
-3. Ajoute le frontmatter YAML obligatoire (type, tags, summary, created)
+3. Ajoute le frontmatter YAML obligatoire (type, tags, summary, created au format ISO avec heure : `YYYY-MM-DDTHH:MM`)
 4. Ecris le contenu : 10-30 lignes max, 1 sujet = 1 note
 5. Ajoute des liens `related:` si pertinent
 
@@ -36,7 +36,7 @@ Quand tu apprends quelque chose de nouveau sur le projet, cree une note :
 type: fact
 tags: [api, port, serveur]
 summary: "Le serveur ecoute sur le port 8080 en HTTPS"
-created: 2026-06-04
+created: 2026-06-04T00:00
 ---
 # Port serveur
 
@@ -50,7 +50,7 @@ Les certificats sont dans `certs/`.
 type: decision
 tags: [auth, jwt]
 summary: "JWT choisi pour l'auth API au lieu de sessions"
-created: 2026-06-04
+created: 2026-06-04T00:00
 ---
 # JWT pour l'authentification
 
